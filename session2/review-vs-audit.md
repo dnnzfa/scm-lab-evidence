@@ -1,0 +1,3 @@
+# Code Review vs. Formal Configuration Audit
+
+On pull request #2, I did a solo review of session2/traceability-note.md without a partner to check its accuracy, required fields, and formatting before merging into main, whereas when another person leaves a review comment, the author responds to the feedback, updates the branch if changes are needed, and resolves the discussion before merging. By contrast, formal configuration audits (FCA and PCA) are planned, independent verifications—typically around a release or baseline—where FCA checks that the product meets its requirements and PCA checks that the built product matches its documentation. 
